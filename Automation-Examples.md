@@ -54,9 +54,14 @@ automation:
 type: entities
 title: Wilma today
 entities:
-  - entity: sensor.wilma_emma_next_lesson
-  - entity: sensor.wilma_emma_unread_messages
-  - entity: sensor.wilma_emma_unread_bulletins
-  - entity: sensor.wilma_emma_attendance_marks
-  - entity: calendar.wilma_emma_schedule
+  - entity: sensor.wilma_studenta_next_lesson
+  - entity: sensor.wilma_studenta_unread_messages
+  - entity: sensor.wilma_studenta_unread_bulletins
+  - entity: sensor.wilma_studenta_attendance_marks
+  - entity: calendar.wilma_studenta_schedule
 ```
+
+## AI Summaries
+
+See [[AI Summaries]] for source-specific blueprints and guidance on storing summaries
+longer than 255 characters.

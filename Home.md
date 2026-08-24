@@ -50,4 +50,5 @@ This gives you both forms of history: live GitHub Wiki history in the `.wiki.git
 - [[Installation and Setup]]
 - [[Entities and Events]]
 - [[Automation Examples]]
+- [[AI Summaries]]
 - [[Development]]
